@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR BURAPA ARTICLE | ฮารุ อุราระ: ม้าแห่งความพยายาม ผู้แพ้ 113 ครั้งแต่ชนะใจคนทั้งประเทศ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Kanit:wght@400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Bai Jamjuree', sans-serif;
+            background: linear-gradient(135deg, #0c0e2a 0%, #1e2255 100%);
+            color: #f0f0f0;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .newspaper-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .header {
+            padding: 25px 30px;
+            background: linear-gradient(90deg, #4a00e0 0%, #8e2de2 100%);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #00b4d8;
+        }
+        
+        .logo {
+            font-family: 'Kanit', sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .logo span {
+            color: #00b4d8;
+        }
+        
+        .date {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .main-content {
+            padding: 30px;
+        }
+        
+        .headline {
+            font-family: 'Kanit', sans-serif;
+            font-size: 42px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: white;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .sub-headline {
+            font-size: 22px;
+            color: #00b4d8;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+        
+        .main-image {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .intro {
+            font-size: 1.1rem;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border-left: 5px solid #8e2de2;
+        }
+        
+        h2 {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 600;
+            color: #00b4d8;
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed rgba(255, 255, 255, 0.2);
+        }
+        
+        h3 {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 500;
+            color: #8e2de2;
+            margin: 20px 0 10px;
+        }
+        
+        .highlight {
+            background: rgba(142, 45, 226, 0.1);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border: 1px solid rgba(142, 45, 226, 0.3);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .stat-card {
+            background: rgba(74, 0, 224, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+            border: 1px solid rgba(74, 0, 224, 0.2);
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            background: rgba(74, 0, 224, 0.15);
+        }
+        
+        .stat-icon {
+            font-size: 2rem;
+            color: #00b4d8;
+            margin-bottom: 15px;
+        }
+        
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #00b4d8;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9rem;
+        }
+        
+        .inspiration-box {
+            background: linear-gradient(135deg, rgba(142, 45, 226, 0.1) 0%, rgba(74, 0, 224, 0.1) 100%);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border: 1px solid rgba(142, 45, 226, 0.2);
+        }
+        
+        .inspiration-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .inspiration-icon {
+            font-size: 1.5rem;
+            color: #00b4d8;
+            margin-right: 15px;
+            min-width: 30px;
+        }
+        
+        .quote {
+            font-style: italic;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            margin: 25px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border-left: 5px solid #8e2de2;
+        }
+        
+        .quote-icon {
+            font-size: 1.5rem;
+            color: #8e2de2;
+            margin-right: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .headline {
+                font-size: 2rem;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="newspaper-container">
+        <div class="header">
+            <div class="logo">HR <span>BURAPA</span> ARTICLE</div>
+            <div class="date">เผยแพร่เมื่อ: 14 กันยายน 2023</div>
+        </div>
+        
+        <div class="main-content">
+            <h1 class="headline">ฮารุ อุราระ: ม้าแห่งความพยายาม ผู้แพ้ 113 ครั้งแต่ชนะใจคนทั้งประเทศ</h1>
+            <p class="sub-headline">เรื่องราวของม้าแข่งที่สร้างแรงบันดาลใจให้กับผู้คนทั่วโลกด้วยความไม่ยอมแพ้</p>
+            
+            <img src="https://images.openai.com/thumbnails/url/D8qN03icu1mUUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq5-Zm5ieWmxfaAuUsXL0S7F0Tw4sz03NCi-uKvByDQjIcczI8osKCvAzrLLMCnY1MvMNCTGMcnK1MC8J9ap09jRM8TNO8TMoyo6K8ChXKwYAyTcorw" alt="ฮารุ อุราระ" class="main-image">
+            
+            <div class="intro">
+                <p>ในโลกของการแข่งขันที่ความสำเร็จวัดกันด้วยจำนวนถ้วยรางวัลและสถิติชัยชนะ เรื่องราวของม้าตัวหนึ่งจากญี่ปุ่นกลับพิสูจน์ให้เห็นว่า <strong>"จิตวิญญาณแห่งการไม่ยอมแพ้"</strong> มีค่ามากกว่าตารางเหรียญรางวัลใดๆ นี่คือเรื่องราวของ <strong>ฮารุ อุราระ (ハルウララ)</strong> ม้าแข่งที่สร้างประวัติศาสตร์ด้วยการ "แพ้" มากที่สุด แต่ในขณะเดียวกันก็กลายเป็นสัญลักษณ์แห่งความหวังและแรงบันดาลใจให้ผู้คนนับล้าน</p>
+            </div>
+            
+            <h2>🍃 จากม้าที่ไม่มีใครต้องการ สู่ดาวเด่นแห่งสนามโคชิ</h2>
+            
+            <p>ฮารุ อุราระ เกิดเมื่อวันที่ <strong>27 กุมภาพันธ์ 1996</strong> ที่ฟาร์มในฮอกไกโด ด้วยสายพันธุ์ Thoroughbred ที่สืบเชื้อสายมาจากม้าแข่งชื่อดังอย่าง <strong>"นิปโป เทโอ"</strong> แต่โชคชะตากลับไม่เอื้ออำนวย เธอเป็นม้าขนาดเล็กและมีนิสัยขี้ตกใจ ทำให้ไม่มีผู้ซื้อคนใดในตลาดม้าสนใจเธอ</p>
+            
+            <p>ในที่สุด เจ้าของฟาร์มเดิมจึงต้องนำเธอไปลงแข่งที่ <strong>สนามแข่งโคชิ (Kōchi Racecourse)</strong> สนามแข่งระดับท้องถิ่นที่ห่างไกลจากแสงสีของโตเกียว จุดเริ่มต้นของการแข่งขันครั้งแรกในปี 1998 ไม่ได้นำมาซึ่งชัยชนะ และนั่นก็เป็นสัญญาณของเส้นทางอาชีพที่ยาวนานถึง 6 ปี โดยที่เธอ <strong>ไม่เคยรู้รสชาติชัยชนะเลยสักครั้ง</strong></p>
+            
+            <h2>📊 113 การต่อสู้ และ 0 ชัยชนะ: สถิติที่โลกจดจำ</h2>
+            
+            <p>สถิติการแข่งขันของฮารุ อุราระ เป็นที่จดจำในหน้าประวัติศาสตร์กีฬาม้าแข่งอย่างไม่อาจลบเลือน:</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🏁</div>
+                    <div class="stat-number">113</div>
+                    <div class="stat-label">ลงแข่งทั้งหมด</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">🥇</div>
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">ชัยชนะ</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">🥈</div>
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">อันดับที่สอง</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">🥉</div>
+                    <div class="stat-number">7</div>
+                    <div class="stat-label">อันดับที่สาม</div>
+                </div>
+            </div>
+            
+            <p>ในปี 2003 ขณะที่สถิติการแพ้ของเธอใกล้แตะ <strong>100 ครั้ง</strong> สื่อญี่ปุ่นเริ่มตระหนักถึงเรื่องราวอันไม่ธรรมดานี้ พวกเขาหันมาเล่าเรื่องของม้าตัวเล็กที่วิ่งมาอย่างไม่ลดละในทุกสนาม โดยไม่ยอมให้ความล้มเหลวในอดีตมาทำให้เธอหยุดเดินหน้า ข่าวสารนี้ได้จุดประกายความสนใจของผู้คน ไม่ใช่เพราะความเร็วหรือทักษะ แต่เป็นเพราะ <strong>"ความพยายามที่บริสุทธิ์"</strong> ของเธอนั่นเอง</p>
+            
+            <h2>💫 การพลิกวิกฤตเป็นโอกาส: ม้าตัวเดียวที่ช่วยสนามแข่งทั้งแห่งได้</h2>
+            
+            <p>ในเวลานั้น สนามแข่งโคชิกำลังประสบ <strong>ปัญหาทางการเงินอย่างรุนแรง</strong> และใกล้จะปิดตัวลง แต่ความน่ารักและจิตใจนักสู้ของฮารุ อุราระ ได้ดึงดูดผู้คนจากทั่วประเทศให้หลั่งไหลมายังสนามแข่งท้องถิ่นแห่งนี้</p>
+            
+            <div class="highlight">
+                <p>แฟนๆ ต่างพากันซื้อตั๋วเข้าชม สินค้าที่ระลึก เช่น ผ้าเช็ดหน้า ตุ๊กตา และเครื่องรางของขลัง ที่มีรูปเธอกลายเป็นที่นิยมอย่างล้นหลาม ผู้คนมาเยือนสนามแข่งไม่ใช่เพื่อเดิมพันว่าเธอจะชนะ แต่มาเพื่อ <strong>"เชียร์" และให้กำลังใจ</strong> เธอต่างหาก</p>
+            </div>
+            
+            <p>คลื่นแห่งความนิยมนี้ได้เพิ่มรายได้ให้กับสนามแข่งอย่างมหาศาล และในที่สุดก็ช่วยให้สนามแข่งโคชิ <strong>รอดพ้นจากวิกฤตการปิดตัวลงได้สำเร็จ</strong> ฮารุ อุราระ จึงไม่ใช่เพียงนักวิ่ง แต่เป็น <strong>"ฮีโร่"</strong> ผู้กอบกู้สนามแข่งและชุมชนนั้นไว้</p>
+            
+            <h2>💖 บทเรียนและแรงบันดาลใจ: แม้แพ้ก็เป็นตำนานได้</h2>
+            
+            <p>เรื่องราวของฮารุ อุราระ ถูกบอกเล่าและจดจำไม่ใช่เพราะความล้มเหลว แต่เป็นเพราะสิ่งที่เธอเป็นตัวแทน:</p>
+            
+            <div class="inspiration-box">
+                <div class="inspiration-item">
+                    <div class="inspiration-icon">🔥</div>
+                    <div>
+                        <h3>ความไม่ยอมแพ้คือชัยชนะอย่างหนึ่ง</h3>
+                        <p>ในทุกครั้งที่เธอออกจากกรงขังและวิ่งไปตามเส้นทาง เธอกำลังส่งข้อความว่า <strong>"การลงมือทำและพยายามจน Finish Line มีคุณค่าในตัวมันเอง"</strong> แม้ผลลัพธ์อาจไม่เป็นดังหวัง แต่จิตวิญญาณที่สู้ต่อคือสิ่งที่สำคัญที่สุด</p>
+                    </div>
+                </div>
+                
+                <div class="inspiration-item">
+                    <div class="inspiration-icon">❤️</div>
+                    <div>
+                        <h3>คุณค่าของสิ่งมีชีวิตไม่ได้วัดด้วยผลงาน</h3>
+                        <p>คนรักเธอเพราะ <strong>"ใจ"</strong> ที่ไม่ยอมแพ้ ไม่ใช่เพราะถ้วยรางวัลที่เธอไม่มี เธอสอนให้เรามองเห็นคุณค่าในตัวตนของตัวเองและผู้อื่น ที่เหนือกว่าผลลัพธ์เชิงตัวเลข</p>
+                    </div>
+                </div>
+                
+                <div class="inspiration-item">
+                    <div class="inspiration-icon">🌟</div>
+                    <div>
+                        <h3>การเป็นตัวเองสามารถสร้างการเปลี่ยนแปลงได้</h3>
+                        <p>ฮารุ อุราระ ไม่ได้พยายามเป็นม้าแข่งตัวอื่น เธอเป็นเพียง <strong>ตัวของตัวเอง</strong> มากที่สุด และนั่นกลับทำให้เธอโดดเด่นและเป็นที่จดจำมากกว่าม้าชนะเลิศหลายตัวเสียอีก ความจริงใจของเธอคือแม่เหล็กดึงดูดใจผู้คน</p>
+                    </div>
+                </div>
+                
+                <div class="inspiration-item">
+                    <div class="inspiration-icon">🙌</div>
+                    <div>
+                        <h3>แรงบันดาลใจสำหรับ "คนธรรมดา"</h3>
+                        <p>ในสังคมที่มักเฉลิมฉลองเพียง "ผู้ชนะ" เรื่องราวของเธอให้กำลังใจกับคนทั่วไปที่อาจรู้สึกว่าตนเอง "ไม่เก่งพอ" หรือ "ล้มเหลว" อยู่เสมอ เธอเป็น living proof ว่า <strong>แม้คุณจะไม่ใช่ที่หนึ่ง แต่การต่อสู้ของคุณก็มีค่าและสามารถสร้างแรงบันดาลใจให้โลกได้เหมือนกัน</strong></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="quote">
+                <p><span class="quote-icon">❝</span>เรื่องราวของฮารุ อุราระ ไม่ใช่เรื่องนิทานของการแพ้ แต่มันคือโศลกอันสวยงามเกี่ยวกับความกล้าหาญที่จะลุกขึ้นอีกครั้งหลังจากล้มลง ไม่ใช่แค่ครั้งเดียว แต่ถึง 113 ครั้ง เธอสอนเราให้วิ่งไปข้างหน้า แม้จะรู้ว่าเส้นชัยแห่งชัยชนะอาจไม่เคยรอเราอยู่ที่ปลายทาง เพราะการวิ่งนั้น本身 ก็คือความหมายที่สวยงามที่สุดแล้ว<span class="quote-icon">❞</span></p>
+            </div>
+            
+            <h2>🌅 ชีวิตบั้นปลายและมรดกที่เหลือไว้</h2>
+            
+            <p>หลังแขวนเบ็ดในปี 2004 ฮารุ อุราระ ใช้ชีวิตอย่างสงบในฟาร์มเกษียณอายุในจังหวัดจิบะ เธอยังได้รับความรักจากแฟนๆ ที่ยังคงไปเยี่ยมเยียนและส่งของขวัญมาให้อย่างต่อเนื่อง ความนิยมของเธอยิ่งทวีคูณขึ้นเมื่อได้กลายเป็นแรงบันดาลใจให้กับตัวละครในเกมและอนิเมะยอดนิยมอย่าง <strong>"Uma Musume: Pretty Derby"</strong></p>
+            
+            <p>ฮารุ อุราระ จากไปอย่างสงบเมื่อวันที่ <strong>9 กันยายน 2025</strong> จากอาการ colic (โรคเกี่ยวกับระบบทางเดินอาหาร) ในอายุ 29 ปี ซึ่งนับว่าอายุยืนยาวมากสำหรับม้า ทว่ามรดกทางจิตวิญญาณของเธอยังคงอยู่เสมอ</p>
+            
+            <footer>
+                <p>© 2023 HR BURAPA ARTICLE | สร้างแรงบันดาลใจจากเรื่องจริงของฮารุ อุราระ</p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
